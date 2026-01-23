@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5825f150457757419190e0664d1812e, type: 3}
+  m_Name: Bridge Config
+  m_EditorClassIdentifier: 
+  _startPrefab: {fileID: 4597639015840751756, guid: b424a067fdf596e49957421208def70a, type: 3}
+  _middlePrefab: {fileID: 2228145441159420944, guid: 92ecff081e514c94abc80e195679a892, type: 3}
+  _fillerPrefab: {fileID: 8659657244269925514, guid: 992056bb70ff17f42bab56151a17a26c, type: 3}
+  _endPrefab: {fileID: 7071485656317088924, guid: fd5f292b3ad3ab540919c298ab47c0b4, type: 3}
+  _startPreviewPrefab: {fileID: 4597639015840751756, guid: 38d8b1c6c886e0d49983a1904994be3a, type: 3}
+  _middlePreviewPrefab: {fileID: 2228145441159420944, guid: bf63ea68b7b0c554ebded4b894597e53, type: 3}
+  _fillerPreviewPrefab: {fileID: 8659657244269925514, guid: 5eb3b805a3df380428a83372684a48d8, type: 3}
+  _endPreviewPrefab: {fileID: 7071485656317088924, guid: 1bd9411b2d4b7f64caf30aa99fe06c7d, type: 3}
+  _collisionRadiusMultiplier: 0.45
+  _verticalOffset: 0.5
+  _baseHeight: 0
+  _fillerPairSize: 2
+  _startMesh: {fileID: 5633196641619828338, guid: edf858080a5240d498859865b5524c4f, type: 3}
+  _midMesh: {fileID: 3275469167035317283, guid: edf858080a5240d498859865b5524c4f, type: 3}
+  _fillerMesh: {fileID: -4817737313560670388, guid: edf858080a5240d498859865b5524c4f, type: 3}
+  _endMesh: {fileID: 2649131733537110833, guid: edf858080a5240d498859865b5524c4f, type: 3}
+  _gpuMaterial: {fileID: 2100000, guid: c83c029a46223ab45b34c98c753e7a6d, type: 2}
+  _gpuColor: {r: 0, g: 0.7100005, b: 1, a: 1}
+  _maxSegments: 32
+  _bridgeCenterY: 1.7450702
+  _bridgeSizeY: 11.502209
+  _startDims:
+    length: 7.862564
+    pivotOffset: 3.9312825
+  _middleDims:
+    length: 7.9973874
+    pivotOffset: 3.9986937
+  _fillerDims:
+    length: 1.0892596
+    pivotOffset: 0.5446295
+  _endDims:
+    length: 7.862564
+    pivotOffset: 3.9312816
+  _bridgeWidth: 2.7034411
